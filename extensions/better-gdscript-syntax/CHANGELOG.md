@@ -18,6 +18,11 @@ NOTE: please use them in this order.
 
 [diff better-gdscript-syntax/v1.0.1...main](https://github.com/Cielquan/krys-colors/compare/better-gdscript-syntax/v1.0.1...main)
 
+### Bugfixes
+
+- Fix integers containing `_` being erroneously flagged as invalid
+- Fix inline arrays in for loops being erroneously matched as type annotations
+
 ## better-gdscript-syntax/v1.0.1 (2026-10-17)
 
 [diff better-gdscript-syntax/v1.0.0...better-gdscript-syntax/v1.0.1](https://github.com/Cielquan/krys-colors/compare/better-gdscript-syntax/v1.0.0...better-gdscript-syntax/v1.0.1)
