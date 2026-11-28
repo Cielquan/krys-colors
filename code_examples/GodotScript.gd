@@ -347,6 +347,8 @@ func _loops() -> void:
     while len(values_non_static) < 10:
         break
 
+    for color_name in ["font_color", &"font_hover_color"]:
+        pass
 
 func _flow() -> void:
     assert(false != true, "Not true!")
