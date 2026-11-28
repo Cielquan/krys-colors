@@ -1680,13 +1680,22 @@ repository:
       "1":
         name: punctuation.section.loop.for.begin.gdscript
     patterns:
-      - name: keyword.control.flow.in.gdscript
-        match: |-
+      - comment: Iterable expression
+        begin: |-
           (?x)
           \b(in)\b
           # regex-end
+        beginCaptures:
+          "1":
+            name: keyword.control.flow.in.gdscript
+        end: |-
+          (?x)
+          (?=[:;#\n])
+          # regex-end
+        patterns:
+          - include: "#expression"
       - include: "#_type-annotations"
-      - include: "#expression"
+
 
   # ----------------------------------------------
   # SECTION: Calls
