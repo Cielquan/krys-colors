@@ -16,7 +16,11 @@ NOTE: please use them in this order.
 
 ## [Unreleased]
 
-[diff better-gdscript-syntax/v1.0.1...main](https://github.com/Cielquan/krys-colors/compare/better-gdscript-syntax/v1.0.1...main)
+[diff better-gdscript-syntax/v1.0.2...main](https://github.com/Cielquan/krys-colors/compare/better-gdscript-syntax/v1.0.2...main)
+
+## better-gdscript-syntax/v1.0.2 (2026-11-28)
+
+[diff better-gdscript-syntax/v1.0.1...better-gdscript-syntax/v1.0.2](https://github.com/Cielquan/krys-colors/compare/better-gdscript-syntax/v1.0.1...better-gdscript-syntax/v1.0.2)
 
 ### Bugfixes
 
