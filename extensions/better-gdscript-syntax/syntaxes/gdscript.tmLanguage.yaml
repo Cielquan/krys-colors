@@ -5077,6 +5077,7 @@ repository:
             | reload                                            (?# ScriptExtension)
             | rename_dependencies                               (?# ResourceFormatLoader)
             | render_callback                                   (?# CompositorEffect)
+            | replaces_source                                   (?# EditorResourceConversionPlugin)
             | request_code_completion                           (?# CodeEdit)
             | reset_state                                       (?# Resource)
             | rest_info                                         (?# PhysicsDirectSpaceState2DExtension / PhysicsDirectSpaceState3DExtension)
